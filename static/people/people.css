@@ -1,0 +1,94 @@
+/* --- Body animatsiyali fon --- */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(-45deg, #1e3c72, #2a5298, #283c86, #45aaf2);
+    background-size: 400% 400%;
+    animation: gradientBG 18s ease infinite;
+}
+
+@keyframes gradientBG {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* --- Container --- */
+.people-container {
+    max-width: 950px;
+    margin: 60px auto;
+    padding: 30px;
+    background: rgba(255,255,255,0.12);
+    backdrop-filter: blur(15px);
+    border-radius: 18px;
+    border: 1px solid rgba(255,255,255,0.25);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+}
+
+/* --- Sarlavha --- */
+.people-container h1 {
+    text-align: center;
+    font-size: 32px;
+    color: #fff;
+    margin-bottom: 25px;
+}
+
+/* --- Jadval --- */
+.people-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: transparent !important; /* oq fon yo‘q */
+    color: #fff;
+}
+
+.people-table th,
+.people-table td {
+    padding: 12px;
+    color: #f0f0f0;
+}
+
+.people-table tr {
+    background: rgba(255,255,255,0.08);
+    transition: 0.3s;
+}
+
+.people-table tr:nth-child(even) {
+    background: rgba(255,255,255,0.05);
+}
+
+.people-table tr:hover {
+    background: rgba(255,255,255,0.25);
+    backdrop-filter: blur(14px);
+}
+
+/* --- Pagination --- */
+.pagination {
+    margin-top: 30px;
+    justify-content: center;
+}
+
+.pagination .page-link {
+    color: #aee5ff;  /* cyan-grey */
+    background: rgba(255,255,255,0.10);
+    padding: 8px 14px;
+    margin: 0 4px;
+    border-radius: 10px;
+    border: 1px solid rgba(255,255,255,0.25);
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.3s;
+    backdrop-filter: blur(8px);
+}
+
+.pagination .page-link:hover {
+    background: rgba(173,235,255,0.25);
+    color: #e6f9ff;
+    border-color: rgba(173,235,255,0.6);
+}
+
+.pagination .active .page-link {
+    background: rgba(0,255,255,0.25);
+    color: #ffffff;
+    border-color: rgba(0,255,255,0.5);
+}
